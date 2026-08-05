@@ -1,0 +1,1096 @@
+* {
+  box-sizing: border-box;
+  margin: 0px;
+}
+.body {
+  min-width: 320px;
+  display: flex;
+  flex-direction: column;
+  height: 5523.06px;
+}
+.heading {
+  width: 100%;
+  height: 44px;
+  display: flex;
+  margin: 0;
+  justify-content: center;
+  align-items: center;
+  padding: 0 150px 0px 150px;
+  padding-right: 150px;
+  gap: 20px;
+  min-width: 1000px;
+  background-color: rgba(255, 255, 255, 0.503);
+  backdrop-filter: blur(100px);
+  font-size: 13px;
+  line-height: 1.4705882353;
+  font-weight: 3900;
+  letter-spacing: -0.022em;
+  font-family:
+    "SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial",
+    sans-serif;
+  color: rgb(36, 36, 39);
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+.heading > .text {
+  height: 100%;
+  width: 1024px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.heading > .text > :nth-child(1) {
+  height: 44px;
+  width: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.search {
+  height: 44px;
+  width: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.shop {
+  height: 44px;
+  width: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.heading > .text > :nth-child(1) img {
+  height: 12.97px;
+  width: 15.7px;
+}
+.hero {
+  width: 100%;
+  height: 692px;
+  padding-top: 10.5px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero > .text {
+  position: absolute;
+  top: 70px;
+  width: 312.23px;
+  height: 455px;
+  /* background-color: brown; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.hero .text1 {
+  width: 100%;
+  height: 98px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.text1 > .head {
+  text-align: center;
+  width: 100%;
+  height: 60px;
+  font-size: 56px;
+  font-weight: 600;
+  font-family:
+    SF Pro Display,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  letter-spacing: -0.005em;
+  line-height: 1.0714285714;
+  color: var(--sk-body-text-color, rgb(29, 29, 31));
+}
+.text1 > .head1 {
+  width: 201px;
+  height: 66px;
+  font-size: 56px;
+  font-weight: 600;
+  font-family:
+    SF Pro Display,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  letter-spacing: -0.005em;
+  line-height: 1.0714285714;
+  color: var(--sk-body-text-color, rgb(29, 29, 31));
+}
+.text1 > .bottom {
+  width: 450px;
+  text-align: center;
+  height: 32px;
+  font-size: 28px;
+  font-weight: 400;
+  font-family:
+    SF Pro Display,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  line-height: 1.1428571429;
+  letter-spacing: 0.007em;
+  color: var(--sk-body-text-color, rgb(29, 29, 31));
+}
+.text > .button {
+  height: 44px;
+  width: 220.91px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 17px;
+}
+.text > .button1 {
+  height: 44px;
+  width: 347.61px;
+  display: flex;
+  justify-content: space-around;
+  margin-top: 17px;
+}
+.text > .button :nth-child(1) {
+  height: 44px;
+  width: 130.71px;
+  display: flex;
+  justify-content: space-between;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  line-height: 1.1764805882;
+  font-weight: 400;
+  letter-spacing: -0.022em;
+  font-family:
+    SF Pro Text,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  background: rgb(0, 113, 227);
+  color: white;
+  border: none;
+  border-radius: 980px;
+  font-size: 17px;
+}
+.text > .button1 :nth-child(1) {
+  height: 44px;
+  width: 130.71px;
+  display: flex;
+  justify-content: space-between;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  line-height: 1.1764805882;
+  font-weight: 400;
+  letter-spacing: -0.022em;
+  font-family:
+    SF Pro Text,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  background: rgb(0, 113, 227);
+  color: white;
+  border: none;
+  border-radius: 980px;
+  font-size: 17px;
+}
+.text > .button :nth-child(2) {
+  height: 44px;
+  width: 73.2px;
+  display: flex;
+  justify-content: space-between;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  line-height: 1.1764805882;
+  font-weight: 400;
+  letter-spacing: -0.022em;
+  font-family:
+    SF Pro Text,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  background: transparent;
+  color: rgb(0, 113, 227);
+  border: 1px solid;
+  border-radius: 980px;
+  font-size: 17px;
+}
+.sec {
+  height: 44px;
+  width: 130.71px;
+  display: flex;
+  justify-content: space-between;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  line-height: 1.1764805882;
+  font-weight: 400;
+  letter-spacing: -0.022em;
+  font-family:
+    SF Pro Text,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  background: transparent;
+  color: rgb(0, 113, 227);
+  border: 1px solid;
+  border-radius: 980px;
+  font-size: 17px;
+}
+body > :nth-child(2) {
+  padding-top: 0;
+}
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.promo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 1764px;
+  width: 100%;
+  gap: 12px;
+  text-align: center;
+  padding: 12px;
+}
+.double {
+  width: 100%;
+  height: 580px;
+  display: flex;
+  gap: 10px;
+}
+.double > .image {
+  width: 50%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+.image > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.promo .tile-content {
+  position: absolute;
+  top: 40px;
+  width: 312.23px;
+  height: 467px;
+  /* background-color: brown; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.promo .top {
+  width: 315.45px;
+  height: 72px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.top > .head {
+  text-align: center;
+  width: 100%;
+  height: 44px;
+  font-family:
+    SF Pro Display,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  font-size: 40px;
+  line-height: 1.1;
+  font-weight: 600;
+  color: #f5f5f7;
+}
+.top > .head1 {
+  text-align: center;
+  width: 100%;
+  height: 44px;
+  font-family:
+    SF Pro Display,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  font-size: 40px;
+  line-height: 1.1;
+  font-weight: 600;
+  color: rgb(29, 29, 31);
+}
+.top > .head2 {
+  text-align: center;
+  width: 100%;
+  height: 44px;
+  font-family:
+    SF Pro Display,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  font-size: 40px;
+  line-height: 1.1;
+  font-weight: 600;
+  color: rgb(29, 29, 31);
+}
+.top > .head1 img {
+  width: 296px;
+  height: 49px;
+}
+.head2 img {
+  width: 156px;
+  height: 49px;
+}
+.head3 img {
+  width: 201px;
+  height: 66px;
+}
+.top > .bottom {
+  width: 100%;
+  text-align: center;
+  font-size: 21px;
+  line-height: 1.1904761905;
+  font-weight: 400;
+  letter-spacing: 0.011em;
+  font-family:
+    SF Pro Display,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  color: #f5f5f7;
+  display: flex;
+  justify-content: center;
+}
+.top > .bottom1 {
+  width: 100%;
+  height: 50px;
+  text-align: center;
+  font-size: 21px;
+  line-height: 1.1904761905;
+  font-weight: 400;
+  letter-spacing: 0.011em;
+  font-family:
+    SF Pro Display,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  color: rgb(29, 29, 31);
+  display: flex;
+  justify-content: center;
+}
+.top1 .bottom2 {
+  width: 265px;
+  height: 75px;
+  font-size: 21px;
+  line-height: 1.1904761905;
+  font-weight: 400;
+  letter-spacing: 0.011em;
+  font-family:
+    SF Pro Display,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  color: rgb(29, 29, 31);
+  display: flex;
+  justify-content: center;
+}
+.top2 .bottom2 {
+  width: 265px;
+  height: 75px;
+  font-size: 21px;
+  line-height: 1.1904761905;
+  font-weight: 400;
+  letter-spacing: 0.011em;
+  font-family:
+    SF Pro Display,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  color: rgb(29, 29, 31);
+  display: flex;
+  justify-content: center;
+}
+.tile-content > .button {
+  height: 36px;
+  width: 178.25px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 17px;
+}
+.tile-content > .button1 {
+  height: 44px;
+  width: 347.61px;
+  display: flex;
+  justify-content: space-around;
+  margin-top: 17px;
+}
+.promo .top1 {
+  width: 315.45px;
+  height: 123px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.promo .top2 {
+  width: 290px;
+  height: 98px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.top2 > .head4 {
+  text-align: center;
+  width: 100%;
+  height: 49px;
+  font-family:
+    SF Pro Display,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  font-size: 40px;
+  line-height: 1.1;
+  font-weight: 600;
+  color: rgb(29, 29, 31);
+}
+.head4 img {
+  width: 108px;
+  height: 49px;
+}
+.tile-content .button2 {
+  height: 36px;
+  width: 145.4px;
+  margin: 12px;
+  display: flex;
+  justify-content: space-around;
+  margin-top: 17px;
+}
+
+.button2 :nth-child(1) {
+  height: 36px;
+  width: 145.4px;
+  display: flex;
+  justify-content: space-between;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  line-height: 1.2857742857;
+  font-weight: 400;
+  letter-spacing: -0.016em;
+  font-family:
+    SF Pro Text,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  background: rgb(0, 113, 227);
+  color: white;
+  border: none;
+  border-radius: 980px;
+}
+.tile-content > .button :nth-child(1) {
+  height: 36px;
+  width: 104.25px;
+  display: flex;
+  justify-content: space-between;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  line-height: 1.2857742857;
+  font-weight: 400;
+  letter-spacing: -0.016em;
+  font-family:
+    SF Pro Text,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  background: rgb(0, 113, 227);
+  color: white;
+  border: none;
+  border-radius: 980px;
+}
+.tile-content > .button1 :nth-child(1) {
+  height: 44px;
+  width: 130.71px;
+  display: flex;
+  justify-content: space-between;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  line-height: 1.1764805882;
+  font-weight: 400;
+  letter-spacing: -0.022em;
+  font-family:
+    SF Pro Text,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  background: rgb(0, 113, 227);
+  color: white;
+  border: none;
+  border-radius: 980px;
+  font-size: 17px;
+}
+.tile-content > .button :nth-child(2) {
+  height: 36px;
+  width: 60px;
+  display: flex;
+  justify-content: space-between;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  line-height: 1.2857742857;
+  font-weight: 400;
+  letter-spacing: -0.016em;
+  font-family:
+    SF Pro Text,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  background: transparent;
+  color: rgb(0, 113, 227);
+  border: 1px solid;
+  border-radius: 980px;
+}
+.tile-content .button3 {
+  height: 36px;
+  width: 230px;
+  display: flex;
+  justify-content: space-around;
+  margin-top: 17px;
+}
+.button3 :nth-child(1) {
+  height: 36px;
+  width: 104.25px;
+  display: flex;
+  justify-content: space-between;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  line-height: 1.2857742857;
+  font-weight: 400;
+  letter-spacing: -0.016em;
+  font-family:
+    SF Pro Text,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  background: rgb(0, 113, 227);
+  color: white;
+  border: none;
+  border-radius: 980px;
+}
+.button3 :nth-child(2) {
+  height: 36px;
+  width: 98.6px;
+  display: flex;
+  justify-content: space-between;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  line-height: 1.2857742857;
+  font-weight: 400;
+  letter-spacing: -0.016em;
+  font-family:
+    SF Pro Text,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  background: transparent;
+  color: rgb(0, 113, 227);
+  border: 1px solid;
+  border-radius: 980px;
+}
+.sec {
+  height: 44px;
+  width: 130.71px;
+  display: flex;
+  justify-content: space-between;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  line-height: 1.1764805882;
+  font-weight: 400;
+  letter-spacing: -0.022em;
+  font-family:
+    SF Pro Text,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  background: transparent;
+  color: rgb(0, 113, 227);
+  border: 1px solid;
+  border-radius: 980px;
+  font-size: 17px;
+}
+.endless-scroll {
+  width: 100%;
+  height: 1132px;
+  background-color: #f5f5f7;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.scroll-headline {
+  width: 100%;
+  height: 60px;
+  font-size: 56px;
+  line-height: 1.0714285714;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  font-family:
+    "SF Pro Display", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial",
+    sans-serif;
+  color: #000;
+  text-align: center;
+  margin-block-start: 0.83em;
+  margin-block-end: 0.8em;
+}
+.tv-gallery {
+  width: 100%;
+  height: 668px;
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 16px;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scroll-snap-type: x mandatory;
+}
+.movies {
+  width: 1263px;
+  height: 100%;
+  position: relative;
+  flex: 0 0 1263px;
+  scroll-snap-align: center;
+  scroll-snap-stop: always;
+}
+.tv-gallery::-webkit-scrollbar {
+  display: none;
+}
+.movies-background {
+  width: 100%;
+  height: 100%;
+}
+.movies-background::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 0 70px 3px rgb(84, 84, 84);
+}
+.movies img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  box-shadow: inset 50px 100px 10px 2px rgba(0, 0, 0, 0.2);
+}
+.tv-bottom-content {
+  width: 1250px;
+  height: 102px;
+  display: flex;
+  padding-bottom: 58px;
+  padding-left: 70px;
+  padding-right: 70px;
+  align-items: center;
+  position: absolute;
+  bottom: 0px;
+}
+.tv-button {
+  /* width:134.96px;
+    height:44px; */
+  width: fit-content;
+  height: fit-content;
+  padding: 12px 22px;
+  font-size: 17px;
+  line-height: 1.1764805882;
+  font-weight: 400;
+  letter-spacing: -0.022em;
+  font-family:
+    "SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial",
+    sans-serif;
+  background-color: white;
+  border-radius: 980px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.tv-longnote {
+  /* width: 100%px; */
+  height: 25px;
+  color: #f5f5f7;
+  font-size: 21px;
+  line-height: 1.1904761905;
+  font-weight: 400;
+  letter-spacing: 0.011em;
+  font-family:
+    "SF Pro Display", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial",
+    sans-serif;
+  padding-inline-start: 18px;
+  text-shadow: 0px 0px 5px rgba(0, 0, 0, 0.6);
+}
+.fam-gallery {
+  width: 100%;
+  height: 277px;
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 16px;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scroll-snap-type: x mandatory;
+}
+.media {
+  width: 470px;
+  height: 100%;
+  position: relative;
+  flex: 0 0 470px;
+  scroll-snap-align: center;
+  scroll-snap-stop: always;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.media-background {
+  width: 100%;
+  height: 100%;
+  box-shadow: inset 4px 4px 10px rgba(0, 0, 0, 0.5);
+}
+.media-background::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 0 70px 3px rgb(56, 56, 56);
+}
+.media-background-color1 {
+  width: 100%;
+  height: 100%;
+  background-color: #1246c4;
+  display: flex;
+  align-items: center;
+}
+.media-background-color2 {
+  width: 100%;
+  height: 100%;
+  background-color: #300402;
+  display: flex;
+  align-items: center;
+}
+.media-background-color3 {
+  width: 100%;
+  height: 100%;
+  background-color: #000000;
+  display: flex;
+  align-items: center;
+}
+.music {
+  width: 226px;
+  height: 226px;
+  margin-left: 19px;
+  position: relative;
+  flex-shrink: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 3px 5px 30px rgba(0, 0, 0, 0.22);
+  z-index: 4;
+  backface-visibility: hidden;
+}
+.fam-gallery::-webkit-scrollbar {
+  display: none;
+}
+.media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.fam-bottom-content {
+  width: 100%;
+  height: 51px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row-reverse;
+  padding-bottom: 15px;
+  padding-left: 19px;
+  padding-right: 15px;
+  align-items: center;
+  position: absolute;
+  bottom: 0px;
+}
+.fam-button {
+  /* width:134.96px;
+    height:44px; */
+  width: fit-content;
+  height: fit-content;
+  padding-inline: 16px;
+  padding-block: 9px;
+  font-size: 14px;
+  line-height: 1.2857742857;
+  font-weight: 400;
+  letter-spacing: -0.016em;
+  font-family:
+    "SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial",
+    sans-serif;
+  margin-right: 14px;
+  margin-block: 14px;
+  background-color: white;
+  border-radius: 980px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.fam-longnote {
+  width: 300px;
+  height: 25px;
+  text-align: left;
+  color: #f5f5f7;
+  font-size: 14px;
+  line-height: 1.2857742857;
+  font-weight: 600;
+  letter-spacing: -0.016em;
+  font-family:
+    "SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial",
+    sans-serif;
+  padding-inline-start: 18px;
+  text-shadow: 0px 0px 5px rgba(0, 0, 0, 0.6);
+}
+.fam-logo {
+  width: 100%;
+  height: 36px;
+  position: absolute;
+  top: 0;
+  padding-block-start: 15px;
+  padding-inline-end: 15px;
+  display: flex;
+  flex-direction: row-reverse;
+  color: white;
+}
+.fam-logo-container {
+  height: 21px;
+  width: 68px;
+}
+.fam-logo svg {
+  fill: white;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.footer {
+  width: 100%;
+  height: 1011.66px;
+  display: flex;
+  justify-content: center;
+  background: rgb(245, 245, 247);
+}
+.footer-center {
+  width: 1024px;
+  height: 100%;
+  max-width: 980px;
+  /* padding: 0 22px; */
+  /* background-color: aqua; */
+}
+.footnotes {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.16);
+  padding: 17px 0 11px;
+  border-color: rgba(0, 0, 0, 0.16);
+  color: rgba(0, 0, 0, 0.56);
+  font-size: 12px;
+  line-height: 1.3333733333;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  font-family:
+    "SF Pro Text", "Myriad Set Pro", "SF Pro Icons", "Apple Legacy Chevron",
+    "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+}
+.footnotes ol {
+  list-style-position: outside;
+  display: block;
+  list-style-type: decimal;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  padding-inline-start: 20px;
+  unicode-bidi: isolate;
+}
+.unlisted {
+  display: block;
+  list-style-type: disc;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  padding-left: 0px;
+  unicode-bidi: isolate;
+  list-style: none;
+  margin: 0;
+}
+.unlisted > li {
+  padding-bottom: 0.8em;
+}
+.unlisted p {
+  padding-top: 0.8em;
+}
+.unlisted a {
+  color: rgba(0, 0, 0, 0.72);
+}
+.directory {
+  width: 100%;
+  height: fit-content;
+  font-size: 12px;
+  line-height: 1.3333733333;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  font-family:
+    "SF Pro Text", "Myriad Set Pro", "SF Pro Icons", "Apple Legacy Chevron",
+    "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+}
+.column {
+  width: 196px;
+  height: max-content;
+}
+.col-inside {
+  padding-top: 20px;
+}
+.column ul {
+  list-style: none;
+  padding: 0;
+}
+.column h3 {
+  font-size: 12px;
+  line-height: 1.3333733333;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  font-family:
+    "SF Pro Text", "Myriad Set Pro", "SF Pro Icons", "Apple Legacy Chevron",
+    "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+  font-weight: 600;
+  margin-bottom: 0.8em;
+  margin-inline-end: 20px;
+  outline: none;
+}
+.column li {
+  padding-bottom: 0.8em;
+  font-size: 12px;
+  line-height: 1.3333733333;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  font-family:
+    "SF Pro Text", "Myriad Set Pro", "SF Pro Icons", "Apple Legacy Chevron",
+    "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+  color: rgba(0, 0, 0, 0.56);
+}
+.footer-bottom {
+  width: 100%;
+  height: 126px;
+  padding-top: 37px;
+  border-top: none;
+  padding: 17px 0 11px;
+  font-size: 12px;
+  line-height: 1.3333733333;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  font-family:
+    "SF Pro Text", "Myriad Set Pro", "SF Pro Icons", "Apple Legacy Chevron",
+    "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+  color: rgba(0, 0, 0, 0.56);
+}
+.footer-shop {
+  margin-bottom: 16px;
+  padding-bottom: 19px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.16);
+}
+.footer-shop a {
+  color: rgb(0, 102, 204);
+}
+.footer-end {
+  display: flex;
+}
+.footer-legal {
+  display: flex;
+  width: 745.82px;
+  height: 26px;
+  position: relative;
+  top: -3px;
+  z-index: 1;
+  font-size: 12px;
+  line-height: 1.3333733333;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  font-family:
+    "SF Pro Text", "Myriad Set Pro", "SF Pro Icons", "Apple Legacy Chevron",
+    "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+}
+.footer-copyright {
+  width: fit-content;
+  height: 16px;
+  margin-inline-end: 30px;
+  margin-top: 5px;
+  list-style-type: none;
+  float: inline-start;
+}
+.footer-legal ul {
+  display: flex;
+  margin-inline-end: 30px;
+  margin-top: 5px;
+  list-style-type: none;
+  float: inline-start;
+}
+.footer-legal li {
+  padding: 0 9px;
+  margin-inline-start: -9px;
+  display: inline-block;
+  white-space: nowrap;
+}
